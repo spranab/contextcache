@@ -1,7 +1,7 @@
-"""ContextCache: KV cache routing for tool selection — 290x faster TTFT.
+"""ContextCache: KV cache routing for tool selection — up to 29.2x faster TTFT.
 
 Multi-tenant tool routing with cached KV states. Register tool sets,
-route queries to the right tool in ~150ms instead of ~58s.
+route queries to the right tool in ~200ms instead of ~5.6s (50 tools).
 
 SDK usage:
     from context_cache import ContextCacheClient

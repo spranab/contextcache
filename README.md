@@ -761,14 +761,37 @@ Paper PDF: [paper/main.pdf](paper/main.pdf)
 Other agent infrastructure by the same author, all aimed at what an agent
 costs and remembers at runtime:
 
+**Tool-cost side:**
+
 - [tier](https://github.com/yantrikos/tier) — the other half of the tool-cost
   problem: adapt which tools a model is shown to the model's size.
-- [yantrikdb](https://github.com/yantrikos/yantrikdb) — cognitive memory
-  engine for agents: temporal decay, contradiction detection, consolidation.
-- [yantrikdb-mcp](https://github.com/yantrikos/yantrikdb-mcp) — that memory as
-  an MCP server for Claude Code, Cursor and Windsurf.
 - [truenas-mcp](https://github.com/spranab/truenas-mcp) — 278 actions behind
   one hierarchical MCP tool, the same token-budget idea applied to a NAS API.
+- [discord-mcp](https://github.com/spranab/discord-mcp) — 30+ Discord actions
+  behind one hierarchical MCP tool with tiered discovery, same pattern again.
+
+**Memory side (what an agent remembers between runs):**
+
+- [yantrikdb](https://github.com/yantrikos/yantrikdb) — cognitive memory
+  engine for agents: temporal decay, contradiction detection, consolidation.
+- [yantrikdb-server](https://github.com/yantrikos/yantrikdb-server) — that
+  same engine packaged to run as a library, MCP server, or HTTP cluster.
+- [yantrikdb-mcp](https://github.com/yantrikos/yantrikdb-mcp) — that memory as
+  an MCP server for Claude Code, Cursor and Windsurf.
+- [yantrikdb-client](https://github.com/yantrikos/yantrikdb-client) — typed
+  Python SDK for YantrikDB over HTTP: remember, recall, contradiction handling.
+- [langchain-yantrikdb](https://github.com/yantrikos/langchain-yantrikdb) —
+  YantrikDB wired into LangChain as a VectorStore and ChatMessageHistory.
+- [yantrikdb-hermes-plugin](https://github.com/yantrikos/yantrikdb-hermes-plugin)
+  — YantrikDB memory provider for NousResearch/hermes-agent.
+- [openclaw-memory-yantrikdb](https://github.com/yantrikos/openclaw-memory-yantrikdb)
+  — OpenClaw memory plugin backed by YantrikDB, with conflict-aware briefings.
+- [yantrik-memory](https://github.com/yantrikos/yantrik-memory) — persistent
+  cognitive memory for agents on the YantrikDB engine, with evolving
+  personality traits and bond progression layered on top.
+- [chronicler](https://github.com/yantrikos/chronicler) — self-hosted AI
+  roleplay client whose memory survives long campaigns via tiered
+  canon/heuristic/reflex writes.
 
 ## License
 
